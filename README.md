@@ -11,9 +11,9 @@ tools/classify.py
 
 | class | domains | instances | list |
 |---|---|---|---|
-| RT | 15 | 300 | [RT/README.md](RT/README.md) |
-| SNP | 14 | 306 | [SNP/README.md](SNP/README.md) |
-| LNP | 29 | 653 | [LNP/README.md](LNP/README.md) |
+| RT | 13 | 260 | [RT/README.md](RT/README.md) |
+| SNP | 9 | 180 | [SNP/README.md](SNP/README.md) |
+| LNP | 20 | 440 | [LNP/README.md](LNP/README.md) |
 
 A folder counts as one domain; variants and tracks of the same domain are separate folders (see "Names").
 No domain of the collection falls outside the linear classes, so there is no `other/` directory.
@@ -64,16 +64,14 @@ Limits of the rule:
   source, written with hyphens.
 - `-opt` and `-sat` mark instance sets meant for optimal and for satisficing planners. The column "track" in the class
   READMEs is `opt`, `sat` or `unspecified`.
-- A variant of a domain (another domain file, another metric, or another instance set) is a folder of its own.
-  `-alt` marks a copy that differs from the IPC copy of the same name; the note in the class README says how.
-  `expedition-ipc2026` is the IPC 2026 copy of `expedition`.
+- A variant of a domain (another domain file, another metric, or another instance set) is a folder of its own;
+  the note in the class README says how it differs. `expedition-ipc2026` is the IPC 2026 copy of `expedition`.
 
 ## Sources
 
 - IPC 2023 numeric dataset: https://github.com/ipc2023-numeric/ipc2023-dataset
 - IPC 2026 numeric dataset: https://github.com/ipc2026-numeric/ipc2026-dataset
 - ENHSP, folder `ijcai18_benchmarks`: https://github.com/hstairs/enhsp
-- Patty, folder `files`: https://github.com/matteocarde/patty
 - The earlier layout of this repository (see the git history).
 
 The files are copies of the sources with line endings normalised to LF. The licences of the sources apply to them.
